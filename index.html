@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#120F0E">
+  <title>Мацони — ресторан грузинской и черноморской кухни в Анапе</title>
+  <meta name="description" content="Горячие хинкали, домашние сыры и блюда с мангала в ресторане «Мацони». Анапа, ул. Ленина, 3. Ежедневно с 11:00 до 23:00.">
+  <link rel="icon" href="images/granat.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body id="top">
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></symbol>
+    <symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M12 6.5V12l4 2"/></symbol>
+    <symbol id="calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2.5"/><path d="M7.5 2.5v5m9-5v5M3 10h18m-13 4h.3m3.5 0h.3m3.6 0h.3m-8 3.5h.3m3.5 0h.3"/></symbol>
+    <symbol id="book" viewBox="0 0 24 24"><path d="M12 6C9 4 5 4 2 5v14c3-1 7-1 10 1 3-2 7-2 10-1V5c-3-1-7-1-10 1Zm0 0v14"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14m0-14L5 19"/></symbol>
+    <symbol id="zoom" viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></symbol>
+    <symbol id="telegram" viewBox="0 0 24 24"><path d="M21.5 3.5 18 21l-8-6 7-7-10 6-5-3z"/></symbol>
+    <symbol id="whatsapp" viewBox="0 0 24 24"><path d="M4 17a9.5 9.5 0 1 1 3 3l-5 1.5Z"/><path fill="currentColor" stroke="none" d="M8 7c1-.6 1.4 0 1.7.6l.9 2c.2.6-.4 1.1-1 1.8.8 1.6 1.9 2.5 3.6 3.2l1-1.3c.4-.5 1.4 0 2.9.9 1.1.6-.2 3.4-2.6 3-3.5-.6-7.5-4-7.5-7.8C7 8.3 7.3 7.6 8 7Z"/></symbol>
+  </svg>
+
+  <a class="skip" href="#main">К содержанию</a>
+  <header class="header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="Мацони, на главную"><img src="images/granat.svg" width="46" height="53" alt="">Мацони</a>
+      <nav id="navigation" aria-label="Главное меню">
+        <a href="#about">О ресторане</a>
+        <a href="#menu">Меню</a>
+        <a href="#atmosphere">Атмосфера</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <a class="button header-cta" href="#booking"><span>Забронировать<span class="cta-end"> стол</span></span></a>
+      <button class="burger" aria-controls="navigation" aria-expanded="false" aria-label="Открыть навигацию"><span></span></button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="headline">
+      <div class="slides">
+        <img class="slide active" src="images/hero.webp" srcset="images/hero-sm.webp 1050w, images/hero.webp 1774w" sizes="(max-width: 700px) 140vw, 100vw" fetchpriority="high" alt="Хинкали с кинзой и чёрным перцем">
+        <img class="slide" src="images/bread.webp" srcset="images/bread-sm.webp 1050w, images/bread.webp 1774w" sizes="(max-width: 700px) 140vw, 100vw" fetchpriority="low" alt="Хачапури по-аджарски" aria-hidden="true">
+        <img class="slide" src="images/lamb.webp" srcset="images/lamb-sm.webp 1050w, images/lamb.webp 1774w" sizes="(max-width: 700px) 140vw, 100vw" fetchpriority="low" alt="Каре ягнёнка на углях" aria-hidden="true">
+      </div>
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <a class="rating" href="https://yandex.ru/maps/?text=Мацони%20Анапа%20Ленина%203" target="_blank" rel="noopener">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 1 3.4 7.1 7.8 1.1-5.7 5.5 1.4 7.8-6.9-3.7-7 3.7 1.4-7.8L.8 9.2l7.8-1.1Z"/></svg>
+            <strong>5.0</strong> на Яндекс Картах <span>•</span> 7 600+ отзывов
+          </a>
+          <h1 id="headline">Вкус Грузии<br><em>у Чёрного моря</em></h1>
+          <p>Грузинская и черноморская кухня в самом сердце Анапы</p>
+          <div class="actions">
+            <a class="button primary" href="#booking"><svg class="icon" aria-hidden="true"><use href="#calendar"/></svg>Забронировать стол</a>
+            <a class="button" href="#menu"><svg class="icon" aria-hidden="true"><use href="#book"/></svg>Смотреть меню</a>
+          </div>
+        </div>
+        <div class="hero-bottom">
+          <div class="info">
+            <a href="#contacts"><svg class="icon" aria-hidden="true"><use href="#pin"/></svg>Анапа, ул. Ленина, 3</a>
+            <span><svg class="icon" aria-hidden="true"><use href="#clock"/></svg>Ежедневно 11:00 – 23:00</span>
+          </div>
+          <div class="slider-controls" role="group" aria-label="Фотографии блюд">
+            <div class="counter" aria-hidden="true"><span id="current">01</span><span class="track"></span>03</div>
+            <span class="sr-only" id="slide-title" aria-live="polite"></span>
+            <button class="round prev" aria-label="Предыдущее блюдо"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
+            <button class="round next" aria-label="Следующее блюдо"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section wrap about" aria-labelledby="story-title">
+      <img class="craft reveal" src="images/hands.webp" alt="Повар вручную собирает складки хинкали" width="1254" height="1254" loading="lazy">
+      <div class="story reveal">
+        <p class="eyebrow">О ресторане</p>
+        <h2 id="story-title">Как в гостях<br><em>у своих</em></h2>
+        <p>В «Мацони» мы встречаем гостей так, как принято на Кавказе. Сразу ставим на стол домашние сыры, ломаем ещё горячий хлеб и разливаем вино по бокалам.</p>
+        <p>Хинкали лепим вручную. На открытом огне готовим ягнёнка и черноморскую рыбу. А хачапури советуем брать один на двоих, чтобы вместе макать хрустящие края в тёплый сулугуни.</p>
+      </div>
+    </section>
+
+    <section id="menu" class="section menu" aria-labelledby="menu-title">
+      <div class="wrap reveal">
+        <h2 id="menu-title">Меню</h2>
+        <div class="tabs" role="tablist" aria-label="Разделы меню">
+          <button role="tab" id="hits" aria-selected="true" aria-controls="dishes">Хиты</button>
+          <button role="tab" id="dough" aria-selected="false" tabindex="-1" aria-controls="dishes">Хинкали и хачапури</button>
+          <button role="tab" id="grill" aria-selected="false" tabindex="-1" aria-controls="dishes">Мангал и рыба</button>
+          <button role="tab" id="drinks" aria-selected="false" tabindex="-1" aria-controls="dishes">Вина и напитки</button>
+        </div>
+        <div id="dishes" role="tabpanel" aria-labelledby="hits" tabindex="0"></div>
+        <noscript>Включите JavaScript для просмотра меню.</noscript>
+        <p class="note">Меню и цены приведены для примера.</p>
+      </div>
+    </section>
+
+    <section id="atmosphere" class="section wrap reveal" aria-labelledby="gallery-title">
+      <h2 id="gallery-title">Атмосфера</h2>
+      <div class="gallery">
+        <button aria-haspopup="dialog"><img src="images/hall.webp" loading="lazy" alt="Вечер в зале ресторана"></button>
+        <button aria-haspopup="dialog"><img src="images/bread.webp" loading="lazy" alt="Хачапури прямо из печи"></button>
+        <button aria-haspopup="dialog"><img src="images/wine.webp" loading="lazy" alt="Бокал красного вина при свечах"></button>
+        <button aria-haspopup="dialog"><img src="images/lamb.webp" loading="lazy" alt="Каре ягнёнка с томатами и гранатом"></button>
+      </div>
+    </section>
+
+    <section id="booking" class="section booking" aria-labelledby="booking-title">
+      <div class="wrap reveal">
+        <div>
+          <p class="eyebrow">Бронирование</p>
+          <h2 id="booking-title">Ваш столик<br><em>в&nbsp;«Мацони»</em></h2>
+          <p>Ждём вас ежедневно с 11:00 до 23:00.</p>
+          <p class="note">Форма работает в деморежиме. Чтобы забронировать стол, позвоните нам по номеру <a href="tel:+79288449292">+7 (928) 844-92-92</a>.</p>
+        </div>
+        <form id="reservation" autocomplete="on">
+          <label>Имя<input id="guest" autocomplete="given-name" placeholder="Ваше имя" required maxlength="60"></label>
+          <label>Телефон<input type="tel" id="phone" autocomplete="tel" placeholder="+7 (___) ___-__-__" required maxlength="24"></label>
+          <label>Дата<input type="date" id="date" required></label>
+          <label>Время<select id="time" required><option value="">Выберите</option></select></label>
+          <label>Гости<select id="guests" required></select></label>
+          <button class="button primary" type="submit" disabled><svg class="icon" aria-hidden="true"><use href="#calendar"/></svg>Забронировать стол</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contacts">
+    <div class="wrap">
+      <div class="contacts">
+        <div>
+          <h2>Контакты</h2>
+          <a class="phone" href="tel:+79288449292">+7 (928) 844-92-92</a>
+          <div class="social">
+            <a href="https://t.me/matsoni_restaurant" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#telegram"/></svg>Telegram</a>
+            <a href="https://wa.me/79288449292" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#whatsapp"/></svg>WhatsApp</a>
+          </div>
+        </div>
+        <div class="directions">
+          <h3>Как добраться</h3>
+          <address>г. Анапа, ул. Ленина, 3</address>
+          <p>Ежедневно 11:00 – 23:00</p>
+          <a href="https://yandex.ru/maps/?rtext=~Анапа%2C%20улица%20Ленина%2C%203" target="_blank" rel="noopener">Построить маршрут <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+        </div>
+      </div>
+      <div class="bottom">
+        <a class="brand" href="#top"><img src="images/granat.svg" alt="" width="38" height="44">Мацони</a>
+        <small>Демо-концепт сайта для ресторана Мацони</small>
+        <a href="#top" class="round" aria-label="Наверх"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+      </div>
+    </div>
+  </footer>
+
+  <dialog id="confirmation" aria-labelledby="result-title">
+    <button class="round close" aria-label="Закрыть"><svg class="icon" aria-hidden="true"><use href="#close"/></svg></button>
+    <img src="images/granat.svg" alt="" width="45" height="52">
+    <h2 id="result-title">Заявка заполнена</h2>
+    <p id="details"></p>
+    <p>Это демонстрация. Данные не отправлены, столик не забронирован.</p>
+    <a class="button primary" href="tel:+79288449292">Позвонить в ресторан</a>
+  </dialog>
+  <dialog id="viewer" aria-label="Просмотр фотографий">
+    <button class="round close" aria-label="Закрыть"><svg class="icon" aria-hidden="true"><use href="#close"/></svg></button>
+    <button class="round prev" aria-label="Предыдущее фото"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
+    <figure aria-live="polite"><img src="images/hall.webp" loading="lazy" alt=""><figcaption></figcaption></figure>
+    <button class="round next" aria-label="Следующее фото"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
+  </dialog>
+</body>
+</html>
